@@ -9,7 +9,7 @@ namespace JuanCerpa\Infrastructure\Driving\Web\Presentation;
  */
 final class Flash
 {
-    private const KEY = '_qa_flash';
+    private const KEY = '_jc_flash';
 
     public static function start(): void
     {
