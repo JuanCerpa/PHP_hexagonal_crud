@@ -6,7 +6,7 @@ declare(strict_types=1);
 </div>
 </main>
 <footer class="site-footer">
-    Capa de presentación: sin lógica de negocio — datos escapados con <code>e()</code>.
+    &copy; <?= date('Y') ?> JC CRUD usuarios · Arquitectura hexagonal
 </footer>
 </body>
 </html>
